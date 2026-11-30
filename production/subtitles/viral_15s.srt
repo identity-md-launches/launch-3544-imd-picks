@@ -1,0 +1,16 @@
+1
+00:00:01,000 --> 00:00:03,100
+Stop guessing. Choose your games.
+
+2
+00:00:03,100 --> 00:00:06,400
+IMD Swarm researches the evidence.
+
+3
+00:00:06,400 --> 00:00:10,000
+Clear predictions you can understand.
+
+4
+00:00:10,000 --> 00:00:11,500
+Beyond the odds.
+
